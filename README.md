@@ -8,6 +8,7 @@ On peut faire plusieurs choses: <br>
 -Creer un fichier <br>
 -Tout est modifiable <br>
 Et bien d'autres choses... <br>
+YES YES <br>
 Relecture Effectuer par: <br>
 -25015 <br>
 -24207
